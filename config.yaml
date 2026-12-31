@@ -79,7 +79,6 @@ profit_take:
   enabled: true
   trigger_usd: 6
   risk_threshold: 0.5
-  # Profit cap removed - let trades run to TP/SL
   take_profit_usd_per_symbol:
     XAUUSD: 5
   check_interval_seconds: 1
